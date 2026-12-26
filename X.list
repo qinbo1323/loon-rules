@@ -1,0 +1,6 @@
+# X (Twitter) 分流规则 - Loon 订阅规则集
+# 导入时策略选择「全球手动策略」或你想走的节点组
+DOMAIN-SUFFIX,x.com
+DOMAIN-SUFFIX,twitter.com
+DOMAIN-SUFFIX,twimg.com
+DOMAIN-SUFFIX,t.co
